@@ -53,7 +53,6 @@ Read these files before writing the spec:
 - `CLAUDE.md` — roadmap, conventions, schema.
 - `app.py` — existing routes and structure.
 - `database/db.py` — existing schema and functions.
-- All files in `.claude/specs/` — avoid duplicating existing specs.
 
 Check `CLAUDE.md` to confirm the requested step is not already marked complete. If it is, warn the user and stop. If the requested spec already exists or conflicts with another step, stop and ask for clarification rather than overwriting it.
 
