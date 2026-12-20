@@ -35,13 +35,13 @@ If you cannot infer these from `$ARGUMENTS`, ask the user to clarify before proc
 
 Run `git branch` to list existing local branches. If `branch_name` is already taken, append a number: `feature/registration-01`, `feature/registration-02`, etc. Check the numbered candidate is unused before selecting it.
 
-## Step 4 — Switch to main and pull latest
+## Step 4 — Switch to master and pull latest
 
 Run:
 
 ```bash
-git checkout main
-git pull --ff-only origin main
+git checkout master
+git pull --ff-only origin master
 ```
 
 Stop if either command fails. Do not resolve conflicts or reset branches automatically.
